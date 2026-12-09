@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Removed
+
+- 移除子模块：`apps/qtcode`（量潮代码中心，仓库已移交 quanttide-archive 组织，站点 `code.quanttide.com` 下线）
+
 ### 变更
 
 - `apps/qtcloud-meta`（量潮元数据 CLI）自元工程领域迁入：命令 `category` 改名 `paradigm`，「范畴」改「范式」，表改文件优先装载（快照保底），停机位指到填表文件，版本 0.1.0-alpha.2

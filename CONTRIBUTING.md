@@ -6,7 +6,7 @@
 
 子模块按用途分入五组目录：
 
-- `apps/`：可运行的产品与站点，如 `apps/qtcloud-code`、`apps/qtcode`；
+- `apps/`：可运行的产品与站点，如 `apps/qtcloud-code`；
 - `packages/`：可复用的库与工具，如 `packages/quanttide-code-toolkit`；
 - `examples/`：示例与实验室，如 `examples/quanttide-code-lab`；
 - `data/`：记录性材料，如语境、日志、档案、报告、意图、路线图、洞察；

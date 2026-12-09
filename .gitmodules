@@ -22,9 +22,6 @@
 [submodule "docs/bylaw"]
 	path = docs/bylaw
 	url = https://github.com/quanttide/quanttide-bylaw-of-software-engineering.git
-[submodule "apps/qtcode"]
-	path = apps/qtcode
-	url = https://github.com/quanttide/qtcode.git
 [submodule "packages/quanttide-code-toolkit"]
 	path = packages/quanttide-code-toolkit
 	url = https://github.com/quanttide/quanttide-code-toolkit.git
