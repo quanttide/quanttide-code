@@ -4,6 +4,7 @@
 
 ### Removed
 
+- 移除子模块：`apps/qtcloud-meta`（量潮元数据 CLI，qtcloud-meta）
 - 移除子模块：`apps/qtcode`（量潮代码中心，仓库已移交 quanttide-archive 组织，站点 `code.quanttide.com` 下线）
 
 ### 变更
